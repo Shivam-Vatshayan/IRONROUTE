@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ========== SECTION: Head (meta, fonts, CSS) ========== -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inventory | IronRoute Exports</title>
+<meta name="description" content="Export-ready trucks, construction and farm machinery from IronRoute Exports.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/catalogue.css">
+</head>
+<body>
+<!-- ========== SECTION: Top bar ========== -->
+<div class="topbar"><div class="wrap"><span>sales@ironroute.example | Mon to Sat, 9am to 7pm IST</span><a data-wa href="#">WhatsApp us</a></div></div>
+<!-- ========== SECTION: Header & navigation ========== -->
+<header class="header"><div class="wrap">
+<a class="logo" href="index.html">IRON<b>ROUTE</b></a>
+<button class="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+<nav class="nav"><a href="index.html">Home</a><a href="catalogue.html" class="on" aria-current="page">Inventory</a><a href="about.html">About us</a><a href="why-us.html">Why us</a><a href="global-reach.html">Global reach</a><a href="news.html">News</a><a href="contact.html">Contact</a><button class="btn" data-quote>Request a quote</button></nav>
+</div></header>
+<main>
+<!-- ========== SECTION: Page banner ========== -->
+<div class="banner" style="background-image:url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&q=75&w=1600')"><div class="wrap"><h1>Inventory</h1><p>Filter by category, make, year, condition and hours.</p></div></div>
+<!-- ========== SECTION: Filters & sorting ========== -->
+<section class="sec "><div class="wrap">
+<form id="filters" class="filters">
+<input name="q" placeholder="Title, stock ID, make or model" aria-label="Keyword"><select name="cat" aria-label="Category"></select><select name="sub" aria-label="Subcategory"></select><select name="make" aria-label="Manufacturer"></select>
+<select name="cond" aria-label="Condition"><option value="">Any condition</option><option>New</option><option>Used</option><option>Reconditioned</option></select>
+<select name="status" aria-label="Availability"><option value="">Any availability</option><option>Available</option><option>Sold</option></select>
+<input name="from" type="number" placeholder="Year from" aria-label="Year from"><input name="to" type="number" placeholder="Year to" aria-label="Year to"><input name="hrs" type="number" placeholder="Max hours or km" aria-label="Max hours or km">
+<select name="sort" aria-label="Sort"><option value="added">Date added</option><option value="price">Price: low to high</option><option value="year">Newest year</option><option value="hours">Lowest hours or km</option></select>
+<button type="reset" class="btn ghost dark">Reset</button></form>
+<p><b id="count"></b> <button class="btn ghost dark" id="view">List view</button></p><div class="grid" id="list"></div>
+</div></section>
+
+</main>
+<!-- ========== SECTION: Footer (newsletter, links) ========== -->
+<footer class="footer"><div class="wrap">
+<div><h3>Get new stock alerts</h3><form id="news-form"><input type="email" required placeholder="Business email" aria-label="Business email"><button class="btn">Subscribe</button></form></div>
+<div><h3>Pages</h3><a href="catalogue.html">Inventory</a><a href="about.html">About us</a><a href="global-reach.html">Global reach</a><a href="contact.html">Contact</a></div>
+<div><h3>Company</h3><a href="privacy.html">Privacy, cookies and terms</a><a href="admin.html">Staff panel</a><p>Yard: Mundra, Gujarat<br>Registration no: DUMMY-0000</p></div>
+</div></footer>
+<!-- ========== SECTION: Sticky WhatsApp button ========== -->
+<a class="wa" data-wa href="#">WhatsApp</a>
+<!-- ========== SECTION: Scripts ========== -->
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/catalogue.js"></script>
+</body>
+</html>

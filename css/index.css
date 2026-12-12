@@ -1,0 +1,8 @@
+/* ========== SECTION: Home page styles ========== */
+.hero{min-height:620px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(11,31,51,.92),rgba(11,31,51,.35)),none;background-size:cover;background-position:center;background-blend-mode:multiply;box-shadow:inset 0 0 0 2000px rgba(11,31,51,.62)}
+.hero h1{font-size:clamp(2.6rem,6vw,4.6rem);max-width:14ch}
+.search{display:flex;flex-wrap:wrap;gap:10px;background:#fff;padding:14px;border-radius:8px;margin:24px 0;border-bottom:5px solid var(--amber)}
+.search>*{flex:1 1 180px}
+.cat img{height:220px}
+.metrics{display:flex;flex-wrap:wrap;gap:32px}
+.metrics b{display:block;font:700 2.8rem var(--head);color:var(--navy)}

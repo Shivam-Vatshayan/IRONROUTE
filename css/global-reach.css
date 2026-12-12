@@ -1,0 +1,4 @@
+/* ========== SECTION: Global reach page styles ========== */
+.map{background-size:cover;border-radius:10px;padding:90px 24px;text-align:center;box-shadow:inset 0 0 0 2000px rgba(11,31,51,.7);color:#fff}
+.ports{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+#port-info{font-size:1.2rem;color:#fff}

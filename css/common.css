@@ -1,0 +1,50 @@
+/* ========== SECTION: Theme colors & fonts ========== */
+:root{--navy:#0B1F33;--amber:#F5A300;--steel:#4A5B6D;--bg:#F5F7FA;--head:'Barlow Condensed',Impact,sans-serif}
+/* ========== SECTION: Base ========== */
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.65 Inter,Arial,sans-serif;background:var(--bg);color:var(--navy)}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0 0 14px}
+h1{font-size:3rem} h2{font-size:2.3rem} h3{font-size:1.45rem}
+img{max-width:100%;object-fit:cover;background:#cfd8e1}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{width:min(1180px,92%);margin:auto}
+.sec{padding:64px 0} .alt{background:#e9eef4}
+/* ========== SECTION: Top bar & header ========== */
+.topbar{background:var(--navy);color:#fff;font-size:.85rem;padding:6px 0}
+.topbar .wrap,.header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.header{position:sticky;top:0;z-index:20;background:#fff;padding:12px 0;box-shadow:0 2px 12px rgba(11,31,51,.12)}
+.logo{font:700 1.8rem var(--head);text-decoration:none}.logo b{color:#B87400}
+.nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.nav a{text-decoration:none;font-weight:500}.nav a.on,.nav a:hover{box-shadow:0 3px var(--amber)}
+.burger{display:none;font-size:1.6rem;background:none;border:0}
+/* ========== SECTION: Buttons & form fields ========== */
+.btn{display:inline-block;background:var(--amber);color:var(--navy);border:2px solid var(--amber);border-radius:6px;padding:10px 20px;font:600 .95rem Inter,sans-serif;cursor:pointer;text-decoration:none}
+.ghost{background:transparent;color:#fff;border-color:#fff}.ghost.dark{color:var(--navy);border-color:var(--navy)}
+input,select,textarea{width:100%;padding:11px;border:1px solid #b8c4d0;border-radius:6px;font:inherit;background:#fff}
+input[type=checkbox]{width:auto}
+.form{display:grid;gap:12px}
+/* ========== SECTION: Cards & images ========== */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px}
+.card{background:#fff;border-radius:10px;overflow:hidden;text-decoration:none;box-shadow:0 6px 18px rgba(11,31,51,.1);transition:transform .25s}
+.card:hover{transform:translateY(-4px)}
+.card img{display:block;width:100%;height:190px;transition:transform .4s}
+.card:hover img{transform:scale(1.04)}
+.card .body{position:relative;background:#fff;padding:16px}
+.tag{display:inline-block;background:var(--navy);color:#fff;border-radius:4px;padding:1px 9px;font-size:.75rem}
+/* ========== SECTION: Split layout & page banner ========== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.split.top{align-items:start}
+.split>img,.split>div>img{width:100%;height:360px;border-radius:10px}
+.banner{color:#fff;padding:90px 0;background-size:cover;background-position:center;box-shadow:inset 0 0 0 2000px rgba(11,31,51,.68)}
+/* ========== SECTION: Footer, WhatsApp, modal, cookies ========== */
+.footer{background:var(--navy);color:#fff;padding:48px 0 90px}
+.footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.footer a:not(.btn){display:block}.footer input{margin-bottom:8px;color:#000}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#0E7A43;color:#fff;padding:12px 20px;border-radius:40px;text-decoration:none;font-weight:600}
+dialog{border:0;border-radius:10px;padding:22px;width:min(520px,94%)}
+#zoom{width:auto}
+dialog::backdrop{background:rgba(11,31,51,.75)}
+.cookie{position:fixed;left:12px;bottom:12px;z-index:40;max-width:360px;background:#fff;border-top:5px solid var(--amber);padding:16px;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+/* ========== SECTION: Mobile responsive ========== */
+@media(max-width:900px){.burger{display:block}.nav{display:none;width:100%;flex-direction:column;align-items:flex-start}.nav.open{display:flex}.split{grid-template-columns:1fr}.flip>img{order:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

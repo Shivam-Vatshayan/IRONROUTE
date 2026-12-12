@@ -1,0 +1,6 @@
+/* ========== SECTION: Inventory page styles ========== */
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.grid.list{grid-template-columns:1fr}
+.list .card{display:flex;flex-wrap:wrap}
+.list .card>a{flex:0 0 300px;max-width:100%}
+.list .body{flex:1}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ========== SECTION: Head (meta, fonts, CSS) ========== -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staff panel | IronRoute Exports</title>
+<meta name="description" content="Export-ready trucks, construction and farm machinery from IronRoute Exports.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<!-- ========== SECTION: Top bar ========== -->
+<div class="topbar"><div class="wrap"><span>sales@ironroute.example | Mon to Sat, 9am to 7pm IST</span><a data-wa href="#">WhatsApp us</a></div></div>
+<!-- ========== SECTION: Header & navigation ========== -->
+<header class="header"><div class="wrap">
+<a class="logo" href="index.html">IRON<b>ROUTE</b></a>
+<button class="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+<nav class="nav"><a href="index.html">Home</a><a href="catalogue.html">Inventory</a><a href="about.html">About us</a><a href="why-us.html">Why us</a><a href="global-reach.html">Global reach</a><a href="news.html">News</a><a href="contact.html">Contact</a><button class="btn" data-quote>Request a quote</button></nav>
+</div></header>
+<main>
+<!-- ========== SECTION: Add or edit unit ========== -->
+<section class="sec "><div class="wrap">
+<h1>Staff panel (demo)</h1><p>Changes are saved only in this browser.</p><form id="unit-form" class="form"><input type="hidden" name="id"><input name="title" required placeholder="Title"><input name="make" required placeholder="Make"><input name="model" required placeholder="Model"><select name="cat"><option>Construction</option><option>Trucks</option><option>Agriculture</option><option>Attachments</option></select><input name="year" type="number" required placeholder="Year"><input name="hours" type="number" required placeholder="Hours or km"><input name="price" type="number" placeholder="Price USD (0 = on application)"><input name="img" type="url" placeholder="Image URL"><select name="status"><option>Available</option><option>Sold</option><option>Draft</option><option>Archived</option></select><label><input type="checkbox" name="featured"> Featured on home</label><button class="btn">Save unit</button></form>
+</div></section>
+
+<!-- ========== SECTION: Inventory table ========== -->
+<section class="sec alt"><div class="wrap">
+<h2>Inventory</h2><div class="scroll"><table id="units"></table></div>
+</div></section>
+
+<!-- ========== SECTION: Inquiry log & CSV export ========== -->
+<section class="sec "><div class="wrap">
+<h2>Inquiries</h2><button class="btn" id="csv">Export CSV</button><div class="scroll"><table id="leads"></table></div>
+</div></section>
+
+</main>
+<!-- ========== SECTION: Footer (newsletter, links) ========== -->
+<footer class="footer"><div class="wrap">
+<div><h3>Get new stock alerts</h3><form id="news-form"><input type="email" required placeholder="Business email" aria-label="Business email"><button class="btn">Subscribe</button></form></div>
+<div><h3>Pages</h3><a href="catalogue.html">Inventory</a><a href="about.html">About us</a><a href="global-reach.html">Global reach</a><a href="contact.html">Contact</a></div>
+<div><h3>Company</h3><a href="privacy.html">Privacy, cookies and terms</a><a href="admin.html">Staff panel</a><p>Yard: Mundra, Gujarat<br>Registration no: DUMMY-0000</p></div>
+</div></footer>
+<!-- ========== SECTION: Sticky WhatsApp button ========== -->
+<a class="wa" data-wa href="#">WhatsApp</a>
+<!-- ========== SECTION: Scripts ========== -->
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
